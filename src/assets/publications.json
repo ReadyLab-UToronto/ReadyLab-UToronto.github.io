@@ -1,6 +1,17 @@
 {
     "publications": [
         {
+            "title": "Assessing the Prevalence of Artificial Intelligence in Mechanical Engineering and Design Curricula", 
+            "authors": "Pranav Milind Khanolkar, Jerry Lu, Ada Hurst, and Alison Olechowski", 
+            "venue": "Proceedings of the ASME 2024 International Design Engineering Technical Conferences and Computers and Information in Engineering Conference (IDETC-CIE)",
+            "year": 2024, 
+            "links": {
+                "doi": "https://doi.org/10.1115/DETC2024-143693"
+            }, 
+            "abstract": "Engineering curricula undergo frequent change, driven by new technologies and industry needs. Today we are witnessing a significant rise in artificial intelligence (AI) tools, with applications not only across engineering, but specifically in critical endeavors such as design. Given the interest in students in AI techniques, the demand of engineering design employers to hire students with such knowledge, and the fast-evolving nature of the AI field, compared to the slower pace of curriculum evolution, there is thus a need to assess curricular content related to AI in the mechanical engineering curriculum. The purpose of this paper is to provide a baseline assessment of the current prevalence of AI-driven methods and approaches in engineering design education. Current approaches for curricular assessment tend to be resource-intensive and narrow in scope, limiting our capability for large-scale and timely data analysis. Thus we develop a using a novel approach for curriculum data collection and assessment: First, we use web-scraping to collect the titles and descriptions of 2,195 courses in 28 undergraduate mechanical engineering programs. Next we use a list of relevant keywords to search for AI topics in these courses. We find 32 AI-focused courses available to mechanical engineering students, in which nine courses integrate AI and engineering design. These results indicate the limited but emerging prevalence of AI-based courses in engineering design education.", 
+            "tags": ["AI", "Design", "EngEd"]
+        }, 
+        {
             "title": "It's a Complete Haystack: Understanding Dependency Management Needs in Computer-Aided Design", 
             "authors": "Kathy Cheng, Alison Olechowski, and Shurui Zhou",
             "venue": "Proceedings of the ACM on Human-Computer Interaction (CSCW)", 
