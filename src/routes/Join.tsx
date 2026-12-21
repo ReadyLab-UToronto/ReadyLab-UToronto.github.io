@@ -20,13 +20,21 @@ export default function Join() {
             {/* Section 1: Current opportunities */}
             <div className="flex flex-col justify-center md:px-50 px-10 gap-6">
 
+                <div className="text-2xl font-bold">New Openings</div>
+                    <div className="text-lg">We seek students for funded graduate positions starting <b>September 2027</b> in the area of:</div>
+                    <ul className="list-disc list-inside px-8 space-y-1 text-lg">
+                        <li>Applied AI for CAD, agentic AI for CAD</li>
+                        <li>CAD user studies and CAD analytics</li>
+                        <li>Systems engineering applied to development of quantum computing infrastructure</li>
+                    </ul>
+
                 {/* Postdoctoral Research Opportunities */}
                 <div className="text-2xl font-bold">Postdoctoral Research Opportunities</div>
                     <div className="text-lg">Dr. Olechowski has an ongoing search for exceptional Postdoctoral Fellows (PDF) to contribute to the lab's projects, including a major focus on the research of modern, collaborative computer-aided design (CAD) tools at the intersection of engineering design and human computer interaction.</div>
                 
                 {/* Graduate Research Opportunities */}
                 <div className="text-2xl font-bold">Graduate Research Opportunities</div>
-                    <div className="text-lg">For September 2027 start, we seek students to apply to the UofT Mechanical & Industrial Engineering MASc or PhD programs to join our lab. We are looking for strong candidates who might have:</div>
+                    <div className="text-lg">We seek students to apply to the UofT Mechanical & Industrial Engineering MASc or PhD programs to join our lab. We typically look for strong candidates who might have:</div>
                     <ul className="list-disc list-inside px-8 space-y-1">
                         <li>Experience with computer-aided design or model-based systems engineering software</li>
                         <li>Interest in engineering design, human-computer interaction and/or systems engineering</li>
@@ -36,7 +44,7 @@ export default function Join() {
                     </ul>
                 {/* Undergraduate Research Opportunities */}
                 <div className="text-2xl font-bold">Undergraduate Research Opportunities</div>
-                    <div className="text-lg">READY Lab works with undergraduate students through thesis projects, summer research positions, and other research opportunities. Available projects vary each year and may involve engineering design, CAD, data analysis, human factors, and related areas.</div>
+                    <div className="text-lg">Ready Lab works with undergraduate students through thesis projects, summer research positions, and other research opportunities. Available projects vary each year and may involve engineering design, CAD, data analysis, human factors, and related areas.</div>
 
                 <div className="text-lg font-bold">Undergraduate Thesis Projects</div>
                     <div className="text-lg">Students should check the official project listings for their program. These pages include current project descriptions, eligibility requirements, timelines, and application instructions.</div>
