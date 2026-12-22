@@ -22,11 +22,12 @@ export default function Join() {
 
                 <div className="text-2xl font-bold">New Openings</div>
                     <div className="text-lg">We seek students for funded graduate positions starting <b>September 2027</b> in the area of:</div>
-                    <ul className="list-disc list-inside px-8 space-y-1 text-lg">
+                    <ul className="list-disc list-inside px-8 space-y-1">
                         <li>Applied AI for CAD, agentic AI for CAD</li>
                         <li>CAD user studies and CAD analytics</li>
                         <li>Systems engineering applied to development of quantum computing infrastructure</li>
                     </ul>
+                    <div className="text-lg">If these projects suit your skills and interests, please make this clear when you fill out the “Application to Ready Lab” form at the bottom of this page.</div>
 
                 {/* Postdoctoral Research Opportunities */}
                 <div className="text-2xl font-bold">Postdoctoral Research Opportunities</div>
